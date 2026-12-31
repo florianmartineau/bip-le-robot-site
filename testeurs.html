@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tester BIP le robot</title>
+<style>
+  :root { --bg: #fff7e6; --ink: #22202a; --soft: #6b6575; --c: #ffb703; --carte: #fff; --ligne: #e8dcc2; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #1c1a24; --ink: #f5f1e8; --soft: #b9b2c4; --carte: #26232f; --ligne: #3a3546; }
+  }
+  :root[data-theme="dark"] { --bg: #1c1a24; --ink: #f5f1e8; --soft: #b9b2c4; --carte: #26232f; --ligne: #3a3546; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .sous { color: var(--soft); margin: 0 0 24px; }
+  section { background: var(--carte); border: 2px solid var(--ligne); border-radius: 16px; padding: 16px 20px; margin: 0 0 16px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  h2 span { display: inline-block; background: var(--c); color: #22202a; border-radius: 99px; width: 30px; height: 30px; text-align: center; line-height: 30px; margin-right: 8px; font-size: 17px; }
+  ol, ul { margin: 6px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .lien { display: block; word-break: break-all; background: var(--bg); border: 2px dashed var(--c); border-radius: 10px; padding: 10px 12px; font-weight: 600; color: var(--ink); text-decoration: none; margin: 8px 0; }
+  .note { color: var(--soft); font-size: 15px; }
+  .q { border-top: 1px solid var(--ligne); padding: 8px 0; }
+  .q:first-of-type { border-top: 0; }
+  .q b { display: block; }
+  .reponse { border-bottom: 1px dotted var(--soft); height: 26px; }
+  @media print { body { background: #fff; color: #000; } section { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tester BIP le robot 🤖</h1>
+  <p class="sous">Un jeu éducatif pour les enfants de Grande Section (5-6 ans). Merci de m'aider à le tester avant sa sortie !</p>
+
+  <section>
+    <h2><span>1</span>Rejoindre le test (2 minutes)</h2>
+    <ol>
+      <li>Sur votre <b>téléphone ou tablette Android</b>, connecté avec <b>l'adresse Gmail que vous m'avez donnée</b>, ouvrez ce lien :
+        <a class="lien" href="https://play.google.com/apps/testing/io.github.florianmartineau.bip">https://play.google.com/apps/testing/io.github.florianmartineau.bip</a>
+      </li>
+      <li>Touchez <b>« Devenir testeur »</b>.</li>
+      <li>Touchez ensuite <b>« Télécharger sur Google Play »</b> et installez l'application <b>BIP le robot</b>.</li>
+    </ol>
+    <p class="note">Si le lien dit que l'application est introuvable : attendez quelques minutes et réessayez, ou vérifiez que le Play Store utilise bien la même adresse Gmail (photo de profil en haut à droite du Play Store).</p>
+  </section>
+
+  <section>
+    <h2><span>2</span>Garder l'application 14 jours</h2>
+    <ul>
+      <li><b>Ne désinstallez pas l'application et ne quittez pas le test pendant 14 jours.</b> Google exige 12 testeurs pendant 14 jours d'affilée avant d'autoriser la sortie publique.</li>
+      <li>Ouvrez-la de temps en temps, idéalement <b>avec un enfant de 4 à 7 ans</b> : c'est lui le vrai testeur !</li>
+      <li>Les mises à jour arrivent toutes seules par le Play Store.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span>3</span>Me faire vos retours</h2>
+    <p>Répondez simplement au message qui contenait le lien de cette page (SMS, WhatsApp ou e-mail), avec les réponses aux questions ci-dessous. Une phrase par question suffit. Une capture d'écran aide beaucoup quand quelque chose coince.</p>
+    <div class="q"><b>Âge de l'enfant, et téléphone ou tablette utilisé ?</b><div class="reponse"></div></div>
+    <div class="q"><b>L'enfant a-t-il compris seul quoi faire ? Sinon, dans quel jeu a-t-il bloqué ?</b><div class="reponse"></div></div>
+    <div class="q"><b>Un jeu trop facile ? Trop difficile ? Lequel ?</b><div class="reponse"></div></div>
+    <div class="q"><b>La voix de BIP s'entend bien et se comprend bien ?</b><div class="reponse"></div></div>
+    <div class="q"><b>Un appui qui ne marchait pas, un bouton difficile à toucher, un écran bizarre ?</b><div class="reponse"></div></div>
+    <div class="q"><b>Un bug ou un plantage ? Dans quel jeu, et qu'est-ce que l'enfant faisait ?</b><div class="reponse"></div></div>
+    <div class="q"><b>Le jeu préféré de l'enfant ? Celui qu'il n'a pas aimé ?</b><div class="reponse"></div></div>
+    <div class="q"><b>Une idée, une remarque de parent ?</b><div class="reponse"></div></div>
+    <p class="note">Vous pouvez aussi laisser un commentaire privé directement sur la page de l'application dans le Play Store (section « Votre avis » des testeurs) : il n'est visible que par moi.</p>
+  </section>
+
+  <section>
+    <h2><span>?</span>Bon à savoir</h2>
+    <ul>
+      <li>40 jeux sont gratuits, sans publicité et sans compte. Aucune donnée n'est collectée.</li>
+      <li>L'<b>Espace parents</b> (bouton sur l'écran d'accueil) est protégé par une petite multiplication écrite en toutes lettres : il permet de régler le prénom, la couleur de BIP, le temps de jeu par jour et de faire parler BIP plus lentement.</li>
+      <li>Si un écran propose un achat, <b>n'achetez rien</b> : ce n'est pas nécessaire pour le test.</li>
+    </ul>
+  </section>
+
+  <p class="note" style="text-align:center">Merci beaucoup pour votre aide ! 💛</p>
+</main>
+</body>
+</html>
